@@ -1,0 +1,30 @@
+{
+  "name": "Pêvek Eklentilerim",
+  "version": "2026.12.14",
+  "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
+  "author": "SamulVanunu",
+  "scrapers": [
+    {
+      "id": "setfilmizle",
+      "name": "Set Film izle",
+      "description": "setfilmizle.ltd — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "SamulVanunu",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/setfilmizle.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=setfilmizle.ltd&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    }
+  ]
+}

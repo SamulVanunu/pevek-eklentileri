@@ -1,0 +1,11 @@
+{
+  "builtAt": "2026-12-14T22:35:23.220Z",
+  "repo": "SamulVanunu/pevek-eklentileri",
+  "sites": 1,
+  "bundles": 0,
+  "cloudstreamModules": [
+    "SetFilmIzle"
+  ],
+  "nuvioProviders": 1,
+  "errors": []
+}
